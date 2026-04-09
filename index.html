@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connor With Honor | AI Architecture & Growth</title>
+    <link rel="icon" type="image/svg+xml" href="https://storage.googleapis.com/msgsndr/3z37W4oH1lMfraSObL1X/media/697e9404f7a8778ce3d0c151.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --tron-blue: #00f2ff;
+            --tron-dark: #0a0a12;
+            --tron-grid: rgba(0, 242, 255, 0.1);
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--tron-dark);
+            color: #fff;
+            font-family: 'Roboto', sans-serif;
+            background-image: 
+                linear-gradient(var(--tron-grid) 1px, transparent 1px),
+                linear-gradient(90deg, var(--tron-grid) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: grid-drift 20s linear infinite;
+        }
+
+        @keyframes grid-drift {
+            0% { background-position: 0 0, 0 0; }
+            100% { background-position: 200px 200px, 200px 200px; }
+        }
+
+        header {
+            border-bottom: 2px solid var(--tron-blue);
+            padding: 20px;
+            background: rgba(10, 10, 18, 0.9);
+            box-shadow: 0 0 20px var(--tron-blue);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .site-title {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--tron-blue);
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+        }
+
+        .logo-container img {
+            height: 70px;
+            filter: drop-shadow(0 0 5px var(--tron-blue));
+        }
+
+        .phone-banner {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2rem;
+            color: var(--tron-blue);
+            text-shadow: 0 0 10px var(--tron-blue);
+        }
+
+        .phone-banner a,
+        .email-link a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .email-link {
+            font-family: 'Roboto', sans-serif;
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.85);
+            text-align: right;
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .hero-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .bio-photo {
+            width: 100%;
+            max-width: 380px;
+            border: 3px solid var(--tron-blue);
+            box-shadow: 0 0 30px var(--tron-blue);
+            border-radius: 10px;
+            justify-self: center;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border: 2px solid var(--tron-blue);
+            box-shadow: 0 0 15px var(--tron-blue);
+            margin: 30px 0;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+        }
+
+        .series-nav {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .series-nav h3 {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--tron-blue);
+        }
+
+        .featured-title {
+            font-family: 'Orbitron', sans-serif;
+            color: #fff;
+            text-shadow: 0 0 15px var(--tron-blue);
+            margin-bottom: 15px;
+        }
+
+        .featured-cta {
+            display: inline-block;
+            font-size: 1.5rem;
+            padding: 20px 40px;
+            border-width: 3px;
+            background: rgba(0, 242, 255, 0.1);
+        }
+
+        .btn-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .video-btn {
+            background: transparent;
+            border: 1px solid var(--tron-blue);
+            color: var(--tron-blue);
+            padding: 10px 20px;
+            font-family: 'Orbitron', sans-serif;
+            text-decoration: none;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .video-btn:hover {
+            background: var(--tron-blue);
+            color: #000;
+            box-shadow: 0 0 20px var(--tron-blue);
+        }
+
+        .calendar-section {
+            background: rgba(0, 242, 255, 0.05);
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid var(--tron-blue);
+        }
+
+        .brand-links {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+            padding: 20px;
+            border-top: 1px solid var(--tron-blue);
+        }
+
+        .brand-links a {
+            color: var(--tron-blue);
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+        }
+
+        .footer-copyright {
+            text-align: center;
+            margin: 30px 0 10px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+            text-shadow: 0 0 6px rgba(0, 242, 255, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .hero-section { grid-template-columns: 1fr; }
+            .phone-banner { font-size: 1.4rem; }
+            .header-inner { flex-direction: column; text-align: center; }
+            .email-link { text-align: center; }
+        }
+
+        .cursor-halo,
+        .cursor-crosshair {
+            position: fixed;
+            left: 0;
+            top: 0;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+        }
+
+        .cursor-halo {
+            width: 50px;
+            height: 50px;
+            border: 1px solid rgba(0, 242, 255, 0.6);
+            border-radius: 50%;
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.6);
+            transition: transform 0.06s ease-out;
+        }
+
+        .cursor-crosshair {
+            width: 20px;
+            height: 20px;
+        }
+
+        .cursor-crosshair::before,
+        .cursor-crosshair::after {
+            content: "";
+            position: absolute;
+            background: rgba(0, 242, 255, 0.8);
+            box-shadow: 0 0 10px rgba(0, 242, 255, 0.6);
+        }
+
+        .cursor-crosshair::before {
+            width: 20px;
+            height: 1px;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .cursor-crosshair::after {
+            width: 1px;
+            height: 20px;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <div class="header-left">
+            <div class="logo-container">
+                <img src="https://storage.googleapis.com/msgsndr/3z37W4oH1lMfraSObL1X/media/697e9404f7a8778ce3d0c151.svg" alt="Connor With Honor Logo">
+            </div>
+            <div class="site-title">Connor With Honor</div>
+        </div>
+        <div>
+            <div class="phone-banner"><a href="tel:+16614001720">CALL: 661-400-1720</a></div>
+            <div class="email-link"><a href="mailto:connor@honorelevate.com">connor@honorelevate.com</a></div>
+        </div>
+    </div>
+</header>
+
+<div class="cursor-halo" aria-hidden="true"></div>
+<div class="cursor-crosshair" aria-hidden="true"></div>
+
+<div class="main-container">
+    <div class="video-wrapper">
+        <iframe src="https://www.loom.com/embed/5ad412d6033c474ca93a6fd7ce301847" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+    </div>
+
+    <div class="hero-section">
+        <img src="https://storage.googleapis.com/msgsndr/3z37W4oH1lMfraSObL1X/media/696fa38ccc95d73cca1b1774.png" alt="Connor MacIvor" class="bio-photo">
+        <div>
+            <h1 style="font-family: 'Orbitron'; color: var(--tron-blue);">The AI Gravity: Skeptics, Doomers, and Utopians</h1>
+            <p>I’m Connor MacIvor, "Connor with Honor." After 22 years in law enforcement and a career in elite real estate, I’ve seen how technology shifts reality. We are at the edge of the Agentic Shift. Are you prepared for 2026?</p>
+            <p><strong>Hire me to speak to your organization or brokerage about the ethical, practical, and growth-oriented future of AI.</strong></p>
+        </div>
+    </div>
+
+    <div class="series-nav">
+        <h2 class="featured-title">FEATURED MASTERCLASS</h2>
+        <a href="https://9.honorelevate.com" class="video-btn featured-cta">
+            LEVEL UP: 9.HONORELEVATE.COM
+        </a>
+
+        <h3 style="margin-top: 50px;">AI FOR THE 50+ CROWD (BORN BEFORE 1975)</h3>
+        <div class="btn-grid">
+            <a href="https://1.honorelevate.com" class="video-btn">Video 1</a>
+            <a href="https://2.honorelevate.com" class="video-btn">Video 2</a>
+            <a href="https://3.honorelevate.com" class="video-btn">Video 3</a>
+            <a href="https://4.honorelevate.com" class="video-btn">Video 4</a>
+            <a href="https://5.honorelevate.com" class="video-btn">Video 5</a>
+            <a href="https://6.honorelevate.com" class="video-btn">Video 6</a>
+            <a href="https://7.honorelevate.com" class="video-btn">Video 7</a>
+            <a href="https://8.honorelevate.com" class="video-btn">Video 8</a>
+        </div>
+    </div>
+
+    <div class="calendar-section">
+        <h2 style="font-family: 'Orbitron'; text-align: center; color: var(--tron-blue);">BOOK A KEYNOTE OR STRATEGY SESSION</h2>
+        <iframe src="https://api.honorelevate.com/widget/booking/sMwNSzPnGoniBv3yatCI" style="width: 100%; border:none; overflow: hidden; height: 600px;" scrolling="no" id="Z8jnI8EmlhCCe7s59AeT_1770241633556"></iframe>
+    </div>
+
+    <div class="brand-links">
+        <a href="https://connorwithhonor.com">CONNORWITHHONOR.COM</a>
+        <a href="https://santaclaritaopenhouses.com">SANTACLARITAOPENHOUSES.COM</a>
+        <a href="https://honorelevate.com">HONORELEVATE.COM</a>
+    </div>
+
+    <div class="footer-copyright">
+        © Connor With Honor — AI Growth Architect — 2026
+    </div>
+</div>
+
+<script src="https://api.honorelevate.com/js/form_embed.js" type="text/javascript"></script>
+<script>
+    const halo = document.querySelector('.cursor-halo');
+    const crosshair = document.querySelector('.cursor-crosshair');
+
+    window.addEventListener('mousemove', (e) => {
+        const x = e.clientX;
+        const y = e.clientY;
+        halo.style.transform = `translate(${x}px, ${y}px)`;
+        crosshair.style.transform = `translate(${x}px, ${y}px)`;
+    });
+</script>
+</body>
+</html>
